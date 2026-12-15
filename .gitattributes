@@ -1,0 +1,3 @@
+# Keep the files buyers download byte-identical to the kit they were built from.
+* text=auto eol=lf
+*.png binary
